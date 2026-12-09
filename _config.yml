@@ -326,6 +326,7 @@ theme: al_folio_core
 # Plug-ins
 plugins:
   - jekyll-3rd-party-libraries
+  - jekyll-diagrams
   - jekyll-archives-v2
   - jekyll-cache-bust
   - jekyll-email-protect
